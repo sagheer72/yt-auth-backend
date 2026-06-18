@@ -1,0 +1,25 @@
+import { Router } from "express";
+import * as authController from "../controllers/auth.controllers.js";
+
+
+
+const authRouter = Router();
+
+/**
+ *  POST /api/auth/register
+ */
+
+authRouter.post("/register", authController.register);
+
+/**
+ * get /api/auth/get-me
+ */
+authRouter.get("/get-me", authController.getMe)
+
+/**
+ * get/api/auth/refresh-token 
+ */
+authRouter.get("/refresh-Token", authController.refreshtoken) 
+
+
+export default authRouter;
